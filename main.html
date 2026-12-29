@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SAM STOELTJE</title>
+
+<style>
+
+body {
+    font-family: Palatino Linotype;
+    font-style: italic;
+    background-color: rgb(178,178,160);
+}
+
+.top {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: fit-content;
+    margin-left: auto;
+}
+
+.top-title {
+    text-align: right;
+}
+
+.top hr {
+    width: 100%;
+    margin: 5px 0;
+}
+
+hBODY {
+    text-align: left;
+}
+
+hBOTTOM {
+    text-align: right;
+}
+
+.container {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.column {
+    flex: 0 0 auto;
+    width: auto;
+}
+
+.column img {
+    width: 250px;
+    height: auto;
+    display: block;
+}
+
+.rabbits {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 150px;
+    height: auto;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="top">
+    <div class="top-title">SAM STOELTJE</div>
+    <hr>
+</div>
+
+<br>
+
+<div class="container">
+
+    <div class="column">
+        <img src="sam.jpg" alt="HEADSHOT OF SAM">
+    </div>
+
+    <div class="column">
+        <hBODY>
+            Writing<br>
+            C.V.<br>
+            Contact
+        </hBODY>
+    </div>
+
+</div>
+
+<img src="rabbits.jpg" alt="RABBITS" class="rabbits">
+
+</body>
+</html>
